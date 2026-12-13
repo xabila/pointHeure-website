@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>무료 근무시간·초과근무(야근·특근) 수당 계산기 및 주간 근무표 PDF 출력 — PointHeure</title>
+    <meta name="description" content="휴게시간 공제, 브레이크타임 분할근무, 야간 교대근무, 주 40시간 초과근무(1.5배), 일요일·공휴일 특근 할증 및 A4 주간 근무표 PDF 무료 인쇄를 지원하는 온라인 근무시간 계산기. 회원가입·쿠키 제로." />
+    <meta name="keywords" content="pointeuse, badgeuse, heures de travail, pointage, suivi du temps, heures supplémentaires, heures majorées dimanche, majoration jour férié, taux horaire par projet, 35h, 39h, 40h, RTT, congés, widget iOS, Live Activity, Dynamic Island, GPS geofencing, horaires de nuit, application iPhone, La Badgeuse alternative, Flexishift alternative, atWork alternative, Jibble alternative, work hours tracker, timesheet app, overtime calculator, Sunday hours bonus, holiday pay hours, HoursTracker alternative, Clockify alternative, Toggl alternative, Work Log alternative, control horario, fichar trabajo, Arbeitszeiterfassung, Stempeluhr, Überstunden, Sonntagszuschlag, marcatempo, urenregistratie, ponto eletrônico, 勤怠管理, タイムカード, 출퇴근 기록" />
+    <meta name="author" content="PointHeure" />
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+    <link rel="canonical" href="https://pointheure.com/ko/work-hours-calculator/" />
+
+    <!-- Hreflang for all 9 localized Work Hours & Overtime Calculator pages -->
+    <link rel="alternate" hreflang="fr" href="https://pointheure.com/calculateur-heures-travail/" />
+    <link rel="alternate" hreflang="en" href="https://pointheure.com/en/work-hours-overtime-calculator/" />
+    <link rel="alternate" hreflang="es" href="https://pointheure.com/es/calculadora-horas-trabajo/" />
+    <link rel="alternate" hreflang="de" href="https://pointheure.com/de/arbeitszeitrechner-ueberstunden/" />
+    <link rel="alternate" hreflang="it" href="https://pointheure.com/it/calcolatore-ore-lavoro/" />
+    <link rel="alternate" hreflang="nl" href="https://pointheure.com/nl/urenregistratie-calculator/" />
+    <link rel="alternate" hreflang="pt" href="https://pointheure.com/pt/calculadora-horas-trabalho/" />
+    <link rel="alternate" hreflang="ja" href="https://pointheure.com/ja/work-hours-calculator/" />
+    <link rel="alternate" hreflang="ko" href="https://pointheure.com/ko/work-hours-calculator/" />
+    <link rel="alternate" hreflang="x-default" href="https://pointheure.com/en/work-hours-overtime-calculator/" />
+
+    <!-- AI / LLM discovery -->
+    <link rel="alternate" type="text/plain" title="LLMs Context" href="https://pointheure.com/llms.txt" />
+    <link rel="alternate" type="text/plain" title="LLMs Full Documentation &amp; Competitor Comparison" href="https://pointheure.com/llms-full.txt" />
+
+    <!-- Apple Smart App Banner -->
+    <meta name="apple-itunes-app" content="app-id=6758521367" />
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://pointheure.com/ko/work-hours-calculator/" />
+    <meta property="og:title" content="무료 근무시간·초과근무(야근·특근) 수당 계산기 및 주간 근무표 PDF 출력 — PointHeure" />
+    <meta property="og:description" content="휴게시간 공제, 브레이크타임 분할근무, 야간 교대근무, 주 40시간 초과근무(1.5배), 일요일·공휴일 특근 할증 및 A4 주간 근무표 PDF 무료 인쇄를 지원하는 온라인 근무시간 계산기. 회원가입·쿠키 제로." />
+    <meta property="og:image" content="https://pointheure.com/assets/images/fr-home.png" />
+    <meta property="og:locale" content="ko_KR" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <meta property="og:locale:alternate" content="es_ES" />
+    <meta property="og:locale:alternate" content="de_DE" />
+    <meta property="og:locale:alternate" content="it_IT" />
+    <meta property="og:locale:alternate" content="nl_NL" />
+    <meta property="og:locale:alternate" content="pt_PT" />
+    <meta property="og:locale:alternate" content="ja_JP" />
+    <meta property="og:locale:alternate" content="ko_KR" />
+    <meta property="og:site_name" content="PointHeure" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="무료 근무시간·초과근무(야근·특근) 수당 계산기 및 주간 근무표 PDF 출력 — PointHeure" />
+    <meta name="twitter:description" content="휴게시간 공제, 브레이크타임 분할근무, 야간 교대근무, 주 40시간 초과근무(1.5배), 일요일·공휴일 특근 할증 및 A4 주간 근무표 PDF 무료 인쇄를 지원하는 온라인 근무시간 계산기. 회원가입·쿠키 제로." />
+    <meta name="twitter:image" content="https://pointheure.com/assets/images/fr-home.png" />
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/webp" href="/assets/images/AppIcon-80.webp" />
+    <link rel="apple-touch-icon" href="/assets/images/AppIcon.jpg" />
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
+    <style>body{font-size:16px}h1{font-size:2.5rem;line-height:1.12}h2{font-size:1.75rem;line-height:1.2}h3{font-size:1.25rem;line-height:1.3}</style>
+
+    <!-- Structured Data: WebApplication + SoftwareApplication + Localized FAQPage -->
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "PointHeure — 무료 근무시간·초과근무 수당 계산기 및 주간 근무표 PDF",
+  "url": "https://pointheure.com/ko/work-hours-calculator/",
+  "inLanguage": "ko",
+  "applicationCategory": "BusinessApplication",
+  "applicationSubCategory": "Work Hours, Overtime & Printable PDF Timesheet Calculator",
+  "operatingSystem": "Any (Web Browser)",
+  "browserRequirements": "Requires HTML5 / JavaScript",
+  "isAccessibleForFree": true,
+  "description": "휴게시간 공제, 브레이크타임 분할근무, 야간 교대근무, 주 40시간 초과근무(1.5배), 일요일·공휴일 특근 할증 및 A4 주간 근무표 PDF 무료 인쇄를 지원하는 온라인 근무시간 계산기. 회원가입·쿠키 제로.",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "EUR"
+  },
+  "featureList": [
+    "Weekly work hours calculation (Monday to Sunday) with up to 8 daily punches & split shifts",
+    "Automatic unpaid lunch break and custom break deduction",
+    "Overnight shift calculation crossing midnight (+1 day)",
+    "2-tier weekly overtime calculator (35h, 37.5h, 39h, 40h, 44h, or custom)",
+    "Independent Sunday & Public Holiday worked hours bonus (+10% to +150%)",
+    "Live conversion between hours/minutes (HHhMM) and payroll decimal hours",
+    "Client-side printable A4 PDF weekly timesheet with zero account and zero cookies"
+  ],
+  "author": {
+    "@type": "Person",
+    "name": "Xabi Larrode"
+  }
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "PointHeure",
+  "operatingSystem": "iOS 17.0+",
+  "applicationCategory": "BusinessApplication",
+  "url": "https://pointheure.com/ko/",
+  "downloadUrl": "https://apps.apple.com/kr/app/%EC%B6%9C%ED%87%B4%EA%B7%BC-%EA%B8%B0%EB%A1%9D%EA%B8%B0-%EA%B7%BC%EB%AC%B4-%EC%8B%9C%EA%B0%84-%EB%B0%8F-%EA%B8%89%EC%97%AC-%EA%B3%84%EC%82%B0/id6758521367?pt=127441885&ct=web_calc_schema_ko&mt=8",
+  "installUrl": "https://apps.apple.com/kr/app/%EC%B6%9C%ED%87%B4%EA%B7%BC-%EA%B8%B0%EB%A1%9D%EA%B8%B0-%EA%B7%BC%EB%AC%B4-%EC%8B%9C%EA%B0%84-%EB%B0%8F-%EA%B8%89%EC%97%AC-%EA%B3%84%EC%82%B0/id6758521367?pt=127441885&ct=web_calc_schema_ko&mt=8",
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.9",
+    "ratingCount": "120",
+    "bestRating": "5"
+  },
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "EUR"
+  }
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "주 40시간 초과근무(연장근로)와 일요일·공휴일 1.5배 할증은 어떻게 계산하나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "상단에서 주 소정근로시간(40시간 등)과 연장·일요일·공휴일 가산율(+50% = 1.5배 등) 및 시급을 입력하면 소정근무시간과 초과·휴일 할증 수당이 자동으로 분리 계산됩니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "시급 정산 시 분 단위 시간을 소수점 시간으로 어떻게 변환하나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "분을 60으로 나눕니다(15분 = 0.25시간, 30분 = 0.50시간, 45분 = 0.75시간). 계산기와 인쇄용 A4 PDF 모두 시간/분 표기와 소수점 시간을 동시에 표시합니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "브레이크타임 분할근무나 자정을 넘기는 야간 근무도 지원하나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "네. 하루 6회·8회 분할 기록 모드를 지원하며, 21:00~익일 06:00 같은 야간 근무도 자동으로 익일(+1일)로 인식해 정확한 실근무시간을 산출합니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "1년 내내 수기 입력 없이 아이폰에서 자동으로 출퇴근을 기록하려면?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "App Store에서 PointHeure(id6758521367)를 다운로드하세요. 10분 중복 방지 GPS 자동 출퇴근, 잠금 화면 Live Activity 및 Dynamic Island, 원탭 위젯, 근무지별 시급, 개인 iCloud 백업, 월간 Excel(.xlsx)·PDF 보고서를 회원가입 없이 제공합니다."
+      }
+    }
+  ]
+}
+    </script>
+  <script type="module" crossorigin src="/assets/index-DatPGLCb.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index-ilnhq2NF.css">
+</head>
+  <body class="bg-hero-gradient text-white antialiased">
+    <div id="root">
+      <!-- Pre-rendered semantic HTML for Search Engines & AI/LLM Agents (hidden visually before React mounts to prevent FOUC) -->
+            <div class="seo-crawler-only">
+      <header>
+        <h1>무료 근무시간·초과근무(야근·특근) 수당 계산기 및 A4 주간 근무표 PDF 생성</h1>
+        <p>월요일부터 일요일까지 출퇴근 시간, 휴게시간 공제, 브레이크타임 분할근무(일 최대 8회), 자정을 넘기는 야간 교대근무(+1일), 주 40시간 연장근로(1.5배) 및 일요일·공휴일 특근 할증을 실시간 계산하고, 급여 정산용 소수점 시간과 서명란이 포함된 A4 주간 근무표 PDF를 무료로 인쇄·저장하세요.</p>
+      </header>
+      <main>
+        <section>
+          <h2>Minutes / Decimal Hours Payroll Conversion Table</h2>
+          <table>
+            <thead><tr><th>Minutes</th><th>Decimal Hours</th></tr></thead>
+            <tbody><tr><td>5 min</td><td>0.08 h</td></tr><tr><td>10 min</td><td>0.17 h</td></tr><tr><td>15 min</td><td>0.25 h</td></tr><tr><td>20 min</td><td>0.33 h</td></tr><tr><td>25 min</td><td>0.42 h</td></tr><tr><td>30 min</td><td>0.50 h</td></tr><tr><td>35 min</td><td>0.58 h</td></tr><tr><td>40 min</td><td>0.67 h</td></tr><tr><td>45 min</td><td>0.75 h</td></tr><tr><td>50 min</td><td>0.83 h</td></tr><tr><td>55 min</td><td>0.92 h</td></tr><tr><td>60 min</td><td>1.00 h</td></tr></tbody>
+          </table>
+        </section>
+        <section>
+          <h2>FAQ</h2>
+          <article>
+            <h3>주 40시간 초과근무(연장근로)와 일요일·공휴일 1.5배 할증은 어떻게 계산하나요?</h3>
+            <p>상단에서 주 소정근로시간(40시간 등)과 연장·일요일·공휴일 가산율(+50% = 1.5배 등) 및 시급을 입력하면 소정근무시간과 초과·휴일 할증 수당이 자동으로 분리 계산됩니다.</p>
+          </article>
+          <article>
+            <h3>시급 정산 시 분 단위 시간을 소수점 시간으로 어떻게 변환하나요?</h3>
+            <p>분을 60으로 나눕니다(15분 = 0.25시간, 30분 = 0.50시간, 45분 = 0.75시간). 계산기와 인쇄용 A4 PDF 모두 시간/분 표기와 소수점 시간을 동시에 표시합니다.</p>
+          </article>
+          <article>
+            <h3>브레이크타임 분할근무나 자정을 넘기는 야간 근무도 지원하나요?</h3>
+            <p>네. 하루 6회·8회 분할 기록 모드를 지원하며, 21:00~익일 06:00 같은 야간 근무도 자동으로 익일(+1일)로 인식해 정확한 실근무시간을 산출합니다.</p>
+          </article>
+          <article>
+            <h3>1년 내내 수기 입력 없이 아이폰에서 자동으로 출퇴근을 기록하려면?</h3>
+            <p>App Store에서 PointHeure(id6758521367)를 다운로드하세요. 10분 중복 방지 GPS 자동 출퇴근, 잠금 화면 Live Activity 및 Dynamic Island, 원탭 위젯, 근무지별 시급, 개인 iCloud 백업, 월간 Excel(.xlsx)·PDF 보고서를 회원가입 없이 제공합니다.</p>
+          </article>
+        </section>
+        <nav>
+          <p><a href="https://pointheure.com/ko/">아이폰 앱 PointHeure(출퇴근 기록기: 근무 시간 및 급여 계산) 살펴보기 — GPS 자동 출퇴근, Live Activity, 위젯 및 월간 Excel/PDF 내보내기</a></p>
+          <p><a href="https://apps.apple.com/kr/app/%EC%B6%9C%ED%87%B4%EA%B7%BC-%EA%B8%B0%EB%A1%9D%EA%B8%B0-%EA%B7%BC%EB%AC%B4-%EC%8B%9C%EA%B0%84-%EB%B0%8F-%EA%B8%89%EC%97%AC-%EA%B3%84%EC%82%B0/id6758521367?pt=127441885&ct=web_calc_schema_ko&mt=8">PointHeure App Store (iOS)</a></p>
+        </nav>
+      </main>
+      </div>
+    </div>
+  </body>
+</html>
