@@ -350,4 +350,245 @@
     <changefreq>monthly</changefreq>
     <priority>0.3</priority>
   </url>
+  <!-- 20 PointHeure Web Suite & Long-Tail SEO Tool Pages (FR, EN, DE, ES, IT) -->
+  <url>
+    <loc>https://pointheure.com/pointeuse-en-ligne-gratuite/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pointheure.com/pointeuse-en-ligne-gratuite/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pointheure.com/en/free-online-time-clock/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pointheure.com/de/stechuhr-online-kostenlos/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pointheure.com/es/fichar-online-gratis/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://pointheure.com/it/marcatempo-online-gratis/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pointheure.com/en/free-online-time-clock/"/>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://pointheure.com/en/free-online-time-clock/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pointheure.com/pointeuse-en-ligne-gratuite/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pointheure.com/en/free-online-time-clock/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pointheure.com/de/stechuhr-online-kostenlos/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pointheure.com/es/fichar-online-gratis/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://pointheure.com/it/marcatempo-online-gratis/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pointheure.com/en/free-online-time-clock/"/>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://pointheure.com/de/stechuhr-online-kostenlos/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pointheure.com/pointeuse-en-ligne-gratuite/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pointheure.com/en/free-online-time-clock/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pointheure.com/de/stechuhr-online-kostenlos/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pointheure.com/es/fichar-online-gratis/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://pointheure.com/it/marcatempo-online-gratis/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pointheure.com/en/free-online-time-clock/"/>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://pointheure.com/es/fichar-online-gratis/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pointheure.com/pointeuse-en-ligne-gratuite/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pointheure.com/en/free-online-time-clock/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pointheure.com/de/stechuhr-online-kostenlos/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pointheure.com/es/fichar-online-gratis/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://pointheure.com/it/marcatempo-online-gratis/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pointheure.com/en/free-online-time-clock/"/>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://pointheure.com/it/marcatempo-online-gratis/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pointheure.com/pointeuse-en-ligne-gratuite/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pointheure.com/en/free-online-time-clock/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pointheure.com/de/stechuhr-online-kostenlos/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pointheure.com/es/fichar-online-gratis/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://pointheure.com/it/marcatempo-online-gratis/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pointheure.com/en/free-online-time-clock/"/>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://pointheure.com/convertisseur-heures-centiemes/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pointheure.com/convertisseur-heures-centiemes/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pointheure.com/en/minutes-to-decimal-hours-converter/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pointheure.com/de/industrieminuten-dezimalstunden-umrechnen/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pointheure.com/es/convertidor-horas-minutos-decimales/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://pointheure.com/it/convertitore-ore-minuti-centesimi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pointheure.com/en/minutes-to-decimal-hours-converter/"/>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://pointheure.com/en/minutes-to-decimal-hours-converter/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pointheure.com/convertisseur-heures-centiemes/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pointheure.com/en/minutes-to-decimal-hours-converter/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pointheure.com/de/industrieminuten-dezimalstunden-umrechnen/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pointheure.com/es/convertidor-horas-minutos-decimales/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://pointheure.com/it/convertitore-ore-minuti-centesimi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pointheure.com/en/minutes-to-decimal-hours-converter/"/>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://pointheure.com/de/industrieminuten-dezimalstunden-umrechnen/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pointheure.com/convertisseur-heures-centiemes/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pointheure.com/en/minutes-to-decimal-hours-converter/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pointheure.com/de/industrieminuten-dezimalstunden-umrechnen/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pointheure.com/es/convertidor-horas-minutos-decimales/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://pointheure.com/it/convertitore-ore-minuti-centesimi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pointheure.com/en/minutes-to-decimal-hours-converter/"/>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://pointheure.com/es/convertidor-horas-minutos-decimales/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pointheure.com/convertisseur-heures-centiemes/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pointheure.com/en/minutes-to-decimal-hours-converter/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pointheure.com/de/industrieminuten-dezimalstunden-umrechnen/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pointheure.com/es/convertidor-horas-minutos-decimales/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://pointheure.com/it/convertitore-ore-minuti-centesimi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pointheure.com/en/minutes-to-decimal-hours-converter/"/>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://pointheure.com/it/convertitore-ore-minuti-centesimi/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pointheure.com/convertisseur-heures-centiemes/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pointheure.com/en/minutes-to-decimal-hours-converter/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pointheure.com/de/industrieminuten-dezimalstunden-umrechnen/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pointheure.com/es/convertidor-horas-minutos-decimales/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://pointheure.com/it/convertitore-ore-minuti-centesimi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pointheure.com/en/minutes-to-decimal-hours-converter/"/>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://pointheure.com/calcul-heures-supplementaires-35h-39h/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pointheure.com/calcul-heures-supplementaires-35h-39h/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pointheure.com/en/overtime-pay-calculator/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pointheure.com/de/ueberstundenrechner-zuschlaege/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pointheure.com/es/calculadora-horas-extra/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://pointheure.com/it/calcolo-straordinari-busta-paga/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pointheure.com/en/overtime-pay-calculator/"/>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://pointheure.com/en/overtime-pay-calculator/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pointheure.com/calcul-heures-supplementaires-35h-39h/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pointheure.com/en/overtime-pay-calculator/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pointheure.com/de/ueberstundenrechner-zuschlaege/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pointheure.com/es/calculadora-horas-extra/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://pointheure.com/it/calcolo-straordinari-busta-paga/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pointheure.com/en/overtime-pay-calculator/"/>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://pointheure.com/de/ueberstundenrechner-zuschlaege/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pointheure.com/calcul-heures-supplementaires-35h-39h/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pointheure.com/en/overtime-pay-calculator/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pointheure.com/de/ueberstundenrechner-zuschlaege/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pointheure.com/es/calculadora-horas-extra/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://pointheure.com/it/calcolo-straordinari-busta-paga/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pointheure.com/en/overtime-pay-calculator/"/>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://pointheure.com/es/calculadora-horas-extra/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pointheure.com/calcul-heures-supplementaires-35h-39h/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pointheure.com/en/overtime-pay-calculator/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pointheure.com/de/ueberstundenrechner-zuschlaege/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pointheure.com/es/calculadora-horas-extra/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://pointheure.com/it/calcolo-straordinari-busta-paga/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pointheure.com/en/overtime-pay-calculator/"/>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://pointheure.com/it/calcolo-straordinari-busta-paga/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pointheure.com/calcul-heures-supplementaires-35h-39h/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pointheure.com/en/overtime-pay-calculator/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pointheure.com/de/ueberstundenrechner-zuschlaege/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pointheure.com/es/calculadora-horas-extra/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://pointheure.com/it/calcolo-straordinari-busta-paga/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pointheure.com/en/overtime-pay-calculator/"/>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://pointheure.com/calcul-majoration-dimanche-jour-ferie/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pointheure.com/calcul-majoration-dimanche-jour-ferie/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pointheure.com/en/sunday-holiday-pay-calculator/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pointheure.com/de/sonntagszuschlag-feiertagszuschlag-rechner/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pointheure.com/es/calculadora-plus-domingos-festivos/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://pointheure.com/it/calcolo-maggiorazione-domenica-festivi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pointheure.com/en/sunday-holiday-pay-calculator/"/>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://pointheure.com/en/sunday-holiday-pay-calculator/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pointheure.com/calcul-majoration-dimanche-jour-ferie/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pointheure.com/en/sunday-holiday-pay-calculator/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pointheure.com/de/sonntagszuschlag-feiertagszuschlag-rechner/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pointheure.com/es/calculadora-plus-domingos-festivos/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://pointheure.com/it/calcolo-maggiorazione-domenica-festivi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pointheure.com/en/sunday-holiday-pay-calculator/"/>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://pointheure.com/de/sonntagszuschlag-feiertagszuschlag-rechner/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pointheure.com/calcul-majoration-dimanche-jour-ferie/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pointheure.com/en/sunday-holiday-pay-calculator/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pointheure.com/de/sonntagszuschlag-feiertagszuschlag-rechner/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pointheure.com/es/calculadora-plus-domingos-festivos/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://pointheure.com/it/calcolo-maggiorazione-domenica-festivi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pointheure.com/en/sunday-holiday-pay-calculator/"/>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://pointheure.com/es/calculadora-plus-domingos-festivos/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pointheure.com/calcul-majoration-dimanche-jour-ferie/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pointheure.com/en/sunday-holiday-pay-calculator/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pointheure.com/de/sonntagszuschlag-feiertagszuschlag-rechner/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pointheure.com/es/calculadora-plus-domingos-festivos/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://pointheure.com/it/calcolo-maggiorazione-domenica-festivi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pointheure.com/en/sunday-holiday-pay-calculator/"/>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://pointheure.com/it/calcolo-maggiorazione-domenica-festivi/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pointheure.com/calcul-majoration-dimanche-jour-ferie/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pointheure.com/en/sunday-holiday-pay-calculator/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pointheure.com/de/sonntagszuschlag-feiertagszuschlag-rechner/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://pointheure.com/es/calculadora-plus-domingos-festivos/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://pointheure.com/it/calcolo-maggiorazione-domenica-festivi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pointheure.com/en/sunday-holiday-pay-calculator/"/>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
 </urlset>

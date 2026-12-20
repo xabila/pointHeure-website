@@ -1,0 +1,22 @@
+{
+  "name": "PointHeure — Pointeuse Heures de Travail",
+  "short_name": "PointHeure",
+  "description": "Pointeuse en ligne gratuite, calculateur d'heures supplémentaires et convertisseur centièmes paie sans compte.",
+  "start_url": "/pointeuse-en-ligne-gratuite/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0D061D",
+  "theme_color": "#7C3AED",
+  "icons": [
+    {
+      "src": "/assets/images/AppIcon-80.webp",
+      "sizes": "80x80",
+      "type": "image/webp"
+    },
+    {
+      "src": "/assets/images/AppIcon.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg"
+    }
+  ]
+}
